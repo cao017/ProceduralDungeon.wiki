@@ -1,7 +1,7 @@
 
 I will be utilising Unreal Engine version 5.4.4 and begin by creating a 3rd person template, as it offers more initial flexibility for player controls in the testing phase. As it is just a test of the dungeon systems, i will just be using keyboard controls as player control. Options for future game builds, such as which POV to use or whether we want to be able to port this to touch controls, such as phone/iPad, will not be factored into this build, as it will just be a test of the procedural dungeon generation itself.
 
-Inside the Event Graph I set up a simple loop to generate rooms on begin play that will use a random integer to decide how many rooms to spawn, and another randomiser to pick directions.
+Inside the Event Graph, I set up a loop to generate rooms on begin play that will use an integer to decide how many rooms to spawn, and another randomiser to pick directions with the room counter as an easily adjustable integer to allow future changes to the room count if the use case requires.
 <img width="733" height="208" alt="Screenshot 2025-09-17 153440" src="https://github.com/user-attachments/assets/3c2ce693-e664-4a4a-b7a2-877abb30551a" />
 <img width="1054" height="293" alt="Screenshot 2025-09-17 153454" src="https://github.com/user-attachments/assets/1bf66251-7efe-4e95-8d9a-01a91b5937b8" />
 <img width="1458" height="200" alt="Screenshot 2025-09-17 154355" src="https://github.com/user-attachments/assets/9b9a7edf-a8ce-42cf-a507-9d6d3b1b5659" />
