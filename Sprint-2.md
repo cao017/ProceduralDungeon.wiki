@@ -9,5 +9,6 @@ After fixing this issue with the "master" room and using this as a parent, I the
 
 
 
-<img width="1239" height="527" alt="Screenshot 2025-09-18 054923" src="https://github.com/user-attachments/assets/029c8bcf-345f-4576-bcca-f81bcad3d94b" />
+<img width="1239" height="527" alt="Screenshot 2025-09-18 054923" src="https://github.com/user-attachments/assets/029c8bcf-345f-4576-bcca-f81bcad3d94b"/>
 
+I then added a wall to close off unused exits at the end of the completed dungeon generation.
