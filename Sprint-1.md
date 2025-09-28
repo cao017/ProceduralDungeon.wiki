@@ -4,6 +4,7 @@ I will be utilising Unreal Engine version 5.4.4 and begin by creating a 3rd pers
 Inside the Event Graph I set up a simple loop to generate rooms on begin play that will use a random integer to decide how many rooms to spawn, and another randomiser to pick directions.
 <img width="733" height="208" alt="Screenshot 2025-09-17 153440" src="https://github.com/user-attachments/assets/3c2ce693-e664-4a4a-b7a2-877abb30551a" />
 <img width="1054" height="293" alt="Screenshot 2025-09-17 153454" src="https://github.com/user-attachments/assets/1bf66251-7efe-4e95-8d9a-01a91b5937b8" />
+<img width="1458" height="200" alt="Screenshot 2025-09-17 154355" src="https://github.com/user-attachments/assets/9b9a7edf-a8ce-42cf-a507-9d6d3b1b5659" />
 
 I then created a simple initial room that was a simple crossroad of 3 exits that would allow for multiple directions/exits to spawn from. This initial room enabled modularity in that it could be reused and changed later to create a basis for other room variations as it would still have exits lined up for other iterations such as hallways etc
 
