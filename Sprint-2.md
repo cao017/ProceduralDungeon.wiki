@@ -5,7 +5,7 @@ the addition of arrows assisted with debugging this visually, as it helped to ta
 
 <img width="753" height="506" alt="Screenshot 2025-09-17 163121" src="https://github.com/user-attachments/assets/34a1089e-1d95-4bab-af45-a5b1dafe44c2" />
 
-After fixing this issue with the "master" room and using this as a parent, I then created a few more rooms that were children of this that I could change to add variance in the spawning, such as hallway and left and right exiting rooms and adding them to the array. After running a few test spawns, i encountered a few errors where exits were not able to be found. a simple solution to this error was adding another crossroads room to the array.
+After fixing this issue with the "master" room and using this as a parent, I then created a few more rooms that were children of this that I could change to add variance in the spawning, such as a hallway and left and right exiting rooms and added them to the array. After running a few test spawns, i encountered some errors where the generated dungeon had closed itself in and exits were not able to be found. a simple solution to this error was adding another crossroads room to the array to increase the chance of having more available exits.
 
 
 
