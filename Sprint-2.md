@@ -19,5 +19,7 @@ I then added a wall Blueprint class to close off unused exits at the end of the 
 
 <img width="986" height="250" alt="Screenshot 2025-09-28 230350" src="https://github.com/user-attachments/assets/694d8d9e-5da7-4638-955f-a0618a45d615" />
 
+although adding extra crossroads to the array was a great temporary solution, i opted to add an extra redundancy where the dungeon generation had a set timer that, if exceeded due to inability to find exits to place rooms would reset and regenerate the whole dungeon again from scratch.
+
 <img width="884" height="492" alt="Screenshot 2025-09-28 235111" src="https://github.com/user-attachments/assets/dba96c98-8c11-4677-b412-cf2b451d69f9" />
 
