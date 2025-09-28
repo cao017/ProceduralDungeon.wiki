@@ -11,4 +11,6 @@ After fixing this issue with the "master" room and using this as a parent, I the
 
 <img width="1239" height="527" alt="Screenshot 2025-09-18 054923" src="https://github.com/user-attachments/assets/029c8bcf-345f-4576-bcca-f81bcad3d94b"/>
 
-I then added a wall to close off unused exits at the end of the completed dungeon generation.
+I then added a wall Blueprint class to close off unused exits at the end of the completed dungeon generation.
+
+<img width="986" height="250" alt="Screenshot 2025-09-28 230350" src="https://github.com/user-attachments/assets/694d8d9e-5da7-4638-955f-a0618a45d615" />
