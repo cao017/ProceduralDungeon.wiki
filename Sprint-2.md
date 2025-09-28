@@ -18,3 +18,6 @@ After fixing this issue with the "master" room and using this as a parent, I the
 I then added a wall Blueprint class to close off unused exits at the end of the completed dungeon generation.
 
 <img width="986" height="250" alt="Screenshot 2025-09-28 230350" src="https://github.com/user-attachments/assets/694d8d9e-5da7-4638-955f-a0618a45d615" />
+
+<img width="884" height="492" alt="Screenshot 2025-09-28 235111" src="https://github.com/user-attachments/assets/dba96c98-8c11-4677-b412-cf2b451d69f9" />
+
