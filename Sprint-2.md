@@ -5,4 +5,8 @@ the addition of arrows assisted with debugging this visually, as it helped to ta
 
 After fixing this issue with the "master" room and using this as a parent, I then created a few more rooms that were children of this that I could change to add variance in the spawning, such as hallway and left and right exiting rooms and adding them to the array. After running a few test spawns, i encountered a few errors where exits were not able to be found. a simple solution to this error was adding another crossroads room to the array.
 
+<img width="753" height="506" alt="Screenshot 2025-09-17 163121" src="https://github.com/user-attachments/assets/34a1089e-1d95-4bab-af45-a5b1dafe44c2" />
+
+
+<img width="1239" height="527" alt="Screenshot 2025-09-18 054923" src="https://github.com/user-attachments/assets/029c8bcf-345f-4576-bcca-f81bcad3d94b" />
 
