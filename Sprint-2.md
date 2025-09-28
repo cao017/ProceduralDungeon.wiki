@@ -1,3 +1,5 @@
+
 I had noticed what I originally thought was z fighting in random rooms, and to debug this problem, I added arrows to each room.
 the addition of arrows assisted with debugging this visually, as it helped to take note of the orientation of the room spawning. This meant I could now see which exits the rooms were spawning from, and noticed an overlap of rooms was the cause of this apparent "z fighting"
 Applied a detection method that checked to prevent overlapping rooms. You can use a simple array comparison to see if a cell is already occupied and removed that exit from the array so they would not spawn on exits that were already occupied by a room.
+<img width="742" height="443" alt="Screenshot 2025-09-17 153220" src="https://github.com/user-attachments/assets/9cc086e1-5134-419f-99b8-146ea0bf3548" />
